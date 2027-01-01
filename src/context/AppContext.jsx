@@ -6,6 +6,7 @@ const AppContextProvider = (props) => {
   const [user, setUser] = useState(null);
   const [showLogin, setShowLogin] = useState(false);
   const [credit, setCredit] = useState(5);
+  const [creditUsed, setCreditUsed] = useState(0);
 
   const value = {
     user,
@@ -14,6 +15,8 @@ const AppContextProvider = (props) => {
     setShowLogin,
     credit,
     setCredit,
+    creditUsed,
+    setCreditUsed,
   };
 
   return (
